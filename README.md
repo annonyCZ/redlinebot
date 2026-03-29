@@ -1,0 +1,2 @@
+# redlinebot
+Discord Bot
